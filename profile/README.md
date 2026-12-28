@@ -35,7 +35,7 @@ DebatUPC is the university debating society of the **Universitat Politècnica de
 
 | Repository | Description |
 |---|---|
-| [**WebMagnanima**](https://github.com/DebatUPC/WebMagnanima) | Public website ([debatupc.org](https://debatupc.org)) in Catalan, Spanish and English, plus the internal dashboard for registrations, tickets and attendance |
+| [**Website**](https://github.com/DebatUPC/Website) | Public website ([debatupc.org](https://debatupc.org)) in Catalan, Spanish and English, plus the internal dashboard for registrations, tickets and attendance |
 | [**Documentation**](https://github.com/DebatUPC/Documentation) | Single source of technical documentation: architecture, decision records, database and engineering guides |
 
 <div align="center">
