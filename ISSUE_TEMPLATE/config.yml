@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📚 Documentation
+    url: https://github.com/DebatUPC/Documentation
+    about: Architecture, contributing guide and local setup.
+  - name: ✉️ Contact DebatUPC
+    url: https://debatupc.org/ca#contact
+    about: Registrations, partnerships and questions that are not about the code.

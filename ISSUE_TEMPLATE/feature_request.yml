@@ -1,0 +1,49 @@
+name: ✨ Feature request
+description: Propose a new feature or an improvement.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What need does it solve, and for whom (participants, the team, partners)?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should it do? Mock-ups or examples are welcome.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Public website
+        - Registration forms
+        - Dashboard
+        - Emails and tickets
+        - Ràdio Debat
+        - Documentation
+        - CI / deployment
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - Low — nice to have
+        - Medium — needed this season
+        - High — needed for an upcoming event
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Deadlines, events it depends on, alternatives you considered.
