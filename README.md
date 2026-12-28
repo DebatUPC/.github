@@ -8,4 +8,4 @@ Organization-wide files of DebatUPC.
 | `ISSUE_TEMPLATE/` | Default issue forms (bug report, feature request) for every repository without its own |
 | `pull_request_template.md` | Default pull request template for repositories without their own (e.g. `Documentation`) |
 
-`WebMagnanima` keeps its own pull request templates in its `.github/` folder. See the [contributing guide](https://github.com/DebatUPC/Documentation/blob/main/Engineering/CONTRIBUTING.md).
+`Website` keeps its own pull request templates in its `.github/` folder. See the [contributing guide](https://github.com/DebatUPC/Documentation/blob/main/Engineering/CONTRIBUTING.md).
